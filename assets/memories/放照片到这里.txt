@@ -1,0 +1,1 @@
+把预设照片放到这个文件夹，然后在 config.json 的 memories 里登记。
